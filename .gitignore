@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Distribution / Build
+build/
+dist/
+dist_nuitka/
+*.spec
+*.exe
+*.zip
+
+# Logs
+*.log
+*.bak
+
+# VS Code
+.vscode/
+
+# System / Misc
+nul
+Thumbs.db
+Desktop.ini
